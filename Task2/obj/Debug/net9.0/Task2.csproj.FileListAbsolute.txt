@@ -1,0 +1,14 @@
+D:\Workshop2\Task2\bin\Debug\net9.0\Task2.exe
+D:\Workshop2\Task2\bin\Debug\net9.0\Task2.deps.json
+D:\Workshop2\Task2\bin\Debug\net9.0\Task2.runtimeconfig.json
+D:\Workshop2\Task2\bin\Debug\net9.0\Task2.dll
+D:\Workshop2\Task2\bin\Debug\net9.0\Task2.pdb
+D:\Workshop2\Task2\obj\Debug\net9.0\Task2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workshop2\Task2\obj\Debug\net9.0\Task2.AssemblyInfoInputs.cache
+D:\Workshop2\Task2\obj\Debug\net9.0\Task2.AssemblyInfo.cs
+D:\Workshop2\Task2\obj\Debug\net9.0\Task2.csproj.CoreCompileInputs.cache
+D:\Workshop2\Task2\obj\Debug\net9.0\Task2.dll
+D:\Workshop2\Task2\obj\Debug\net9.0\refint\Task2.dll
+D:\Workshop2\Task2\obj\Debug\net9.0\Task2.pdb
+D:\Workshop2\Task2\obj\Debug\net9.0\Task2.genruntimeconfig.cache
+D:\Workshop2\Task2\obj\Debug\net9.0\ref\Task2.dll
